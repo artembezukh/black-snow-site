@@ -1,0 +1,8 @@
+name = "black-snow-site"
+pages_build_output_dir = "."
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "black-snow-list"
+database_id = "ea1f783c-f316-4fee-b2c1-3cc560330d27"
